@@ -38,6 +38,8 @@ class Void {
 2. 代表Java关键字void
 3. 当做占位符使用，比如在容器中指定泛型类型，List<Void>
 
+***
+
 #### 如何实现对Void类的实例化
 一般来讲，我们看到Void类的构造器是私有化的，觉得它就不能被实例化。但是，似乎有方法对其进行实例化，这个方法就是Java提供的反射API。具体代码如下：
 ```java
@@ -67,7 +69,7 @@ public class InstantiateVoid {
 	}
 }
 ```
-
+***
 #### 编写代码时，怎么样才能阻止反射API实例化那些只有私有构造器的类呢
 具体方法：
 1. 私有化构造器，都应该私有化
@@ -120,7 +122,7 @@ public static void main(String[] args) {
 	}
 }
 ```
-
+***
 #### 参考
 1. [java,lang.Void类](http://blog.csdn.net/u012734441/article/details/51614214)
 2. [Stackoverflow：Is Void really uninstantiable?
